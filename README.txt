@@ -1,42 +1,17 @@
-=== Widget for Social Page – Embed Facebook Page in WordPress ===
+=== Widget for Social Page ===
+
 Contributors: mdhadid
-Tags: facebook page, facebook widget, facebook page plugin, facebook embed, social media
-Tested up to: 7.2
+Tags: facebook, facebook page, facebook link, widget, facebook feed
+Tested up to: 7.0
 Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Easily embed your Facebook Page in WordPress sidebars and widget areas. Display your social page directly on your website.
+This plugin will be the best widget for facebook page.
 
 == Description ==
 
-Connect your WordPress website with your Facebook presence using **Widget for Social Page**. This simple plugin allows you to embed your Facebook Page directly into your website's widget areas, making it easier for visitors to discover your social media presence.
-
-Whether you run a business website, blog, online store, or personal website, displaying your Facebook Page can help visitors connect with your brand and find your social updates.
-
-## Perfect for Different Types of Websites
-
-Widget for Social Page is useful for:
-
-- Business websites promoting their Facebook Pages.
-- Blogs connecting readers with social media.
-- Online stores displaying their social presence.
-- Restaurants and cafes sharing their Facebook presence.
-- Personal websites and portfolios.
-- Organizations and communities connecting with followers.
-
-## Why Use Widget for Social Page?
-
-- Embed a Facebook Page in WordPress.
-- Display your social page in widget areas.
-- Add Facebook integration to your website sidebar.
-- Simple widget-based setup.
-- No need to manually edit theme files.
-- Works with WordPress themes that support widget areas.
-
-**Requirements:** A WordPress website and a Facebook Page.
-
-Make your Facebook presence more accessible and help your website visitors connect with you using **Widget for Social Page**.
+It will embed your facebook page into a widget area. You can add a widget in any of your widget areas and It will show your facebook page.
 
 == Installation ==
 
@@ -62,4 +37,4 @@ Absolutely! It will work with any theme where WordPress works.
 == Changelog ==
 
 = 1.0.0 =
-* Initial stable realese
+* Initial stable release

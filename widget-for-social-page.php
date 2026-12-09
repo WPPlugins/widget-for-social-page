@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name: Widget for Social Page – Embed Facebook Page in WordPress
- * Description: Easily embed your Facebook Page in WordPress sidebars and widget areas. Display your social page directly on your website.
+ * Plugin Name: Widget for Social Page
+ * Description: It will embed your facebook page into a widget area. You can add a widget in any of your widget areas and It will show your facebook page.
  * Version: 1.0.0
  * Author: MhrTheme
  * Author URI: https://mhrtheme.com
